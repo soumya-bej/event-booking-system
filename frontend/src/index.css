@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: linear-gradient(to right, #eef2ff, #f8fafc);
+  font-family: sans-serif;
+}
+body.dark {
+  background: #0f172a;
+  color: white;
+}
